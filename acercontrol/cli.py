@@ -18,6 +18,7 @@ Exit codes (CLI layer; orthogonal to wrapper sysexits codes):
     2 usage error (argparse default; also unknown profile via CLI validation)
 """
 from __future__ import annotations
+import utils.session
 import argparse
 import json
 import os

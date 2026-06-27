@@ -10,3 +10,5 @@ dist/
 # Editor / OS noise
 .DS_Store
 *.swp
+config.bat
+node_modules
